@@ -1,0 +1,75 @@
+Info: Processing symbol 'AE1:NFC:NFC_Antenna_25x48mm'.
+Info: Processing symbol 'D1:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'C1:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'U1:NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm'.
+Updated AE1 symbol association from  to /2b5e0ad7-5fa2-423f-8f37-9e4a19a9e89a.
+Updated AE1 sheetname to '/'.
+Updated AE1 sheetfile to 'NFC-business-card-PCB.kicad_sch'.
+Updated AE1 footprint filters to 'NFC_Antenna*'.
+Add net Net-(U1-LB).
+Connected AE1 pin 2 to Net-(U1-LB).
+Add net Net-(U1-LA).
+Connected AE1 pin 1 to Net-(U1-LA).
+Updated AE1 unit metadata.
+Added C1 (footprint 'Capacitor_SMD:C_0603_1608Metric').
+Changed REF** reference designator to C1.
+Changed C1 value from C_0603_1608Metric to 220n.
+Updated C1 symbol association from  to /5358e5c5-91fb-431a-8b2c-bf331708c62f.
+Updated C1 fields.
+Updated C1 sheetname to '/'.
+Updated C1 sheetfile to 'NFC-business-card-PCB.kicad_sch'.
+Updated C1 footprint filters to 'C_*'.
+Add net Net-(U1-VCC).
+Connected C1 pin 1 to Net-(U1-VCC).
+Add net Net-(D1-A).
+Connected C1 pin 2 to Net-(D1-A).
+Updated C1 unit metadata.
+Added D1 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D1.
+Changed D1 value from LED_0805_2012Metric to LED.
+Updated D1 symbol association from  to /1137054e-f36e-472c-81cd-6f90d11080d4.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 sheetfile to 'NFC-business-card-PCB.kicad_sch'.
+Updated D1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected D1 pin 2 to Net-(D1-A).
+Add net Net-(D1-K).
+Connected D1 pin 1 to Net-(D1-K).
+Updated D1 unit metadata.
+Added AE1 (footprint 'NFC:NFC_Antenna_25x48mm').
+Added R1 (footprint 'Resistor_SMD:R_0603_1608Metric').
+Changed REF** reference designator to R1.
+Changed R1 value from R_0603_1608Metric to 47.
+Updated R1 symbol association from  to /6db32222-3f1b-4ec2-bf72-9f15cd4892e4.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'NFC-business-card-PCB.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 1 to Net-(U1-VCC).
+Connected R1 pin 2 to Net-(D1-K).
+Updated R1 unit metadata.
+Changed REF** reference designator to AE1.
+Added U1 (footprint 'NFC:NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm').
+Changed REF** reference designator to U1.
+Changed U1 value from NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm to NT3H2111W0FHKH.
+Updated U1 symbol association from  to /30b1ede4-ff06-4a90-a802-54fcdf835ace.
+Updated U1 fields.
+Updated U1 sheetname to '/'.
+Updated U1 sheetfile to 'NFC-business-card-PCB.kicad_sch'.
+Updated U1 footprint filters to 'NXP*SOT902*'.
+Connected U1 pin 8 to Net-(U1-LB).
+Connected U1 pin 7 to Net-(U1-VCC).
+Add net unconnected-(U1-FD-Pad4).
+Connected U1 pin 4 to unconnected-(U1-FD-Pad4).
+Connected U1 pin 1 to Net-(U1-LA).
+Add net unconnected-(U1-SCL-Pad3).
+Connected U1 pin 3 to unconnected-(U1-SCL-Pad3).
+Add net unconnected-(U1-SDA-Pad5).
+Connected U1 pin 5 to unconnected-(U1-SDA-Pad5).
+Connected U1 pin 6 to Net-(U1-VCC).
+Connected U1 pin 2 to Net-(D1-K).
+Updated U1 unit metadata.
+
+
+Info: Total warnings: 0, errors: 0.
