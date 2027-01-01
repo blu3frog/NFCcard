@@ -20,5 +20,5 @@ Total price PCBA on JLCPCB:$44.52
 [BOM file](production/bom.csv)
 
 ![schematic](image.png)
-![pcb](https://cdn.hackclub.com/01a2c9ce-6ec6-7b70-b038-c179ce4879af/Screenshot%202026-12-31%20025424.png)
-![3d](https://cdn.hackclub.com/01a2c9cf-13c2-7833-8b67-eb5facc109bc/Screenshot%202026-12-31%20025508.png)
+![pcb](https://cdn.hackclub.com/01a2cf29-b042-7148-98bc-fe3e77a9de14/Screenshot%202027-01-01%20034812.png)
+![3d](https://cdn.hackclub.com/01a2cf29-d2db-72a5-aea1-0142fbbe1229/Screenshot%202027-01-01%20034758.png)
